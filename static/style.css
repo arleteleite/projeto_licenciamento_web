@@ -1,0 +1,90 @@
+/* Definições Gerais */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6; /* Cinzento muito claro, confortável para a vista */
+  display: flex;
+  justify_content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  color: #333;
+}
+
+/* O "Cartão" do Formulário */
+.container {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px; /* Largura máxima para não esticar demasiado em PC */
+  margin: 20px;
+}
+
+/* Títulos */
+h1 {
+  color: #2c3e50; /* Azul escuro sóbrio */
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 24px;
+}
+
+/* Campos do Formulário */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #555;
+  font-size: 14px;
+}
+
+input[type="text"],
+input[type="number"],
+select,
+textarea {
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+/* Destaque quando o utilizador clica no campo */
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+/* Botões */
+button {
+  background-color: #2980b9; /* Azul forte */
+  color: white;
+  padding: 15px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #1a5276; /* Azul mais escuro ao passar o rato */
+}
+
+/* Botão específico para gerar PDF (opcional, para diferenciar) */
+.btn-final {
+  background-color: #27ae60; /* Verde para indicar sucesso/finalização */
+}
+
+.btn-final:hover {
+  background-color: #1e8449;
+}

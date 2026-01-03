@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sistema de Licenciamento</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Iniciar Licenciamento</h1>
+
+      <form action="/" method="POST">
+        <label>Nome do Interessado:</label>
+        <input type="text" name="nome" required />
+
+        <label>CPF/CNPJ:</label>
+        <input type="text" name="cpf_cnpj" required />
+
+        <label>O que será licenciado?</label>
+        <select name="tipo_empreendimento" required>
+          <option value="" disabled selected>Selecione...</option>
+          <option value="agro">Atividade Agropecuária</option>
+          <option value="industria">Atividade Industrial</option>
+        </select>
+
+        <button type="submit">Próxima Etapa</button>
+      </form>
+    </div>
+  </body>
+</html>

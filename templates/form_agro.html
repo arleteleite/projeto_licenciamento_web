@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Detalhamento Agropecuário</h1>
+
+      <form action="/finalizar" method="POST">
+        <label>Área da Propriedade (ha):</label>
+        <input type="number" name="area_total" step="0.01" />
+
+        <label>Possui curso d'água?</label>
+        <select name="curso_agua">
+          <option value="sim">Sim</option>
+          <option value="nao">Não</option>
+        </select>
+
+        <button type="submit" class="btn-final">Gerar PDF</button>
+      </form>
+    </div>
+  </body>
+</html>
